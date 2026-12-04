@@ -1583,6 +1583,54 @@
       "project": null,
       "dir": "output/2026-12-03/post-2",
       "delivered": true
+    },
+    {
+      "id": "261204-1",
+      "date": "2026-12-04",
+      "slot": 0,
+      "created_at": "2026-12-04T16:19:16",
+      "topic": "Uber's Base design system and designing for glanceable, on-the-move use",
+      "category": "brand_systems",
+      "format": "carousel",
+      "angle": "breakdown",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "clay",
+      "hook": "A junior designer asked me why Uber uses such stark black-and-white contrast instead of softer visual branding.",
+      "project": null,
+      "dir": "output/2026-12-04/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261204-2",
+      "date": "2026-12-04",
+      "slot": 1,
+      "created_at": "2026-12-04T16:19:49",
+      "topic": "Y2K chrome and translucency with modern restraint",
+      "category": "retro_revival",
+      "format": "single",
+      "angle": "before_after",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "tiles",
+      "hook": "Late 90s chrome failed because of heavy noise and low contrast. Modern glass works when kept strictly to structure.",
+      "project": null,
+      "dir": "output/2026-12-04/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261204-v1",
+      "date": "2026-12-04",
+      "slot": 99,
+      "created_at": "2026-12-04T16:20:37",
+      "topic": "Dark-first design systems",
+      "category": "modern_trends",
+      "format": "video",
+      "angle": "video",
+      "voice": "Playful and curious: 'what if we tried…', then show what happens.",
+      "theme": "skeuo",
+      "hook": "What happens when you build your design system dark-first instead of just inverting light mode?",
+      "project": null,
+      "dir": "output/2026-12-04/video-1",
+      "delivered": true
     }
   ]
 }
