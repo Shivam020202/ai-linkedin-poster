@@ -1823,6 +1823,54 @@
       "project": null,
       "dir": "output/2026-12-17/video-1",
       "delivered": true
+    },
+    {
+      "id": "261218-1",
+      "date": "2026-12-18",
+      "slot": 0,
+      "created_at": "2026-12-18T14:16:46",
+      "topic": "Designing with real data from day one",
+      "category": "experiments",
+      "format": "carousel",
+      "angle": "breakdown",
+      "voice": "Playful and curious: 'what if we tried…', then show what happens.",
+      "theme": "grid",
+      "hook": "Designing with \"Jane Doe\" and perfect square avatars hides UI flaws until production.",
+      "project": null,
+      "dir": "output/2026-12-18/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261218-2",
+      "date": "2026-12-18",
+      "slot": 1,
+      "created_at": "2026-12-18T14:17:51",
+      "topic": "Apple's Human Interface Guidelines and the idea of deference to content",
+      "category": "brand_systems",
+      "format": "single",
+      "angle": "before_after",
+      "voice": "Share a mistake you used to make and what you do now.",
+      "theme": "accent",
+      "hook": "I used to wrap every UI element in heavy borders and drop shadows, thinking that was what made a design look finished.",
+      "project": null,
+      "dir": "output/2026-12-18/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261218-v1",
+      "date": "2026-12-18",
+      "slot": 99,
+      "created_at": "2026-12-18T14:21:28",
+      "topic": "Removing the confirmation dialog and offering undo instead",
+      "category": "breaking_norms",
+      "format": "video",
+      "angle": "video",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "gradient",
+      "hook": "A junior designer asked me why we still put \"Are you sure?\" modals on simple actions like archiving a draft.",
+      "project": null,
+      "dir": "output/2026-12-18/video-1",
+      "delivered": true
     }
   ]
 }
