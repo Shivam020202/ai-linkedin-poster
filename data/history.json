@@ -1871,6 +1871,54 @@
       "project": null,
       "dir": "output/2026-12-18/video-1",
       "delivered": true
+    },
+    {
+      "id": "261219-1",
+      "date": "2026-12-19",
+      "slot": 0,
+      "created_at": "2026-12-19T13:30:45",
+      "topic": "Hand-drawn illustration styles making a comeback in product UI",
+      "category": "retro_revival",
+      "format": "quote",
+      "angle": "reflective",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "glass",
+      "hook": "I hit an empty inbox this morning and found a wobbly, single-line ink sketch instead of a glossy 3D render.",
+      "project": null,
+      "dir": "output/2026-12-19/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261219-2",
+      "date": "2026-12-19",
+      "slot": 1,
+      "created_at": "2026-12-19T13:31:52",
+      "topic": "\"Minimal means fewer features\"",
+      "category": "misconceptions",
+      "format": "checklist",
+      "angle": "checklist",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "aurora",
+      "hook": "Stripping out features to make an interface look minimal usually just shifts the work onto the user.",
+      "project": null,
+      "dir": "output/2026-12-19/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261219-v1",
+      "date": "2026-12-19",
+      "slot": 99,
+      "created_at": "2026-12-19T13:35:49",
+      "topic": "Oversized, expressive typography as the main visual",
+      "category": "modern_trends",
+      "format": "video",
+      "angle": "video",
+      "voice": "Contrarian but fair: challenge a popular habit, then give the nuance.",
+      "theme": "editorial",
+      "hook": "Setting hero text to 96px does not make it art direction; it usually just masks a weak layout.",
+      "project": null,
+      "dir": "output/2026-12-19/video-1",
+      "delivered": true
     }
   ]
 }
