@@ -1919,6 +1919,54 @@
       "project": null,
       "dir": "output/2026-12-19/video-1",
       "delivered": true
+    },
+    {
+      "id": "261220-1",
+      "date": "2026-12-20",
+      "slot": 0,
+      "created_at": "2026-12-20T13:43:24",
+      "topic": "Solving a crowded settings page with progressive disclosure instead of more tabs",
+      "category": "problem_solving",
+      "format": "quote",
+      "angle": "reflective",
+      "voice": "Playful and curious: 'what if we tried…', then show what happens.",
+      "theme": "brutal",
+      "hook": "A settings page with 30 toggles feels like a control room – progressive disclosure can calm the chaos.",
+      "project": null,
+      "dir": "output/2026-12-20/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261220-2",
+      "date": "2026-12-20",
+      "slot": 1,
+      "created_at": "2026-12-20T13:47:36",
+      "topic": "\"Accessibility makes designs ugly\"",
+      "category": "misconceptions",
+      "format": "single",
+      "angle": "bold_statement",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "noir",
+      "hook": "A junior asked me, “Does making our UI accessible ruin its look?”",
+      "project": null,
+      "dir": "output/2026-12-20/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261220-v1",
+      "date": "2026-12-20",
+      "slot": 99,
+      "created_at": "2026-12-20T13:49:41",
+      "topic": "GitHub Primer and building a system around developer workflows",
+      "category": "brand_systems",
+      "format": "video",
+      "angle": "video",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "blueprint",
+      "hook": "Most design systems optimize for splashy marketing surfaces, but developer tools run on raw utility.",
+      "project": null,
+      "dir": "output/2026-12-20/video-1",
+      "delivered": true
     }
   ]
 }
