@@ -2159,6 +2159,54 @@
       "project": null,
       "dir": "output/2026-12-25/video-1",
       "delivered": true
+    },
+    {
+      "id": "261226-1",
+      "date": "2026-12-26",
+      "slot": 0,
+      "created_at": "2026-12-26T14:25:02",
+      "topic": "When a hamburger menu is the right call and when it hides your product",
+      "category": "breaking_norms",
+      "format": "quote",
+      "angle": "reflective",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "clay",
+      "hook": "A junior designer asked me this week why I refused to use a hamburger menu on our primary mobile navigation.",
+      "project": null,
+      "dir": "output/2026-12-26/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261226-2",
+      "date": "2026-12-26",
+      "slot": 1,
+      "created_at": "2026-12-26T14:27:10",
+      "topic": "Designing interfaces for AI features — showing uncertainty and progress",
+      "category": "modern_trends",
+      "format": "checklist",
+      "angle": "checklist",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "tiles",
+      "hook": "Most AI interfaces pretend to know the answer before the response even finishes loading.",
+      "project": null,
+      "dir": "output/2026-12-26/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261226-v1",
+      "date": "2026-12-26",
+      "slot": 99,
+      "created_at": "2026-12-26T14:29:16",
+      "topic": "Bauhaus geometry and primary colours in modern branding",
+      "category": "retro_revival",
+      "format": "video",
+      "angle": "video",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "skeuo",
+      "hook": "Pure primary red and blue from 1919 will fail WCAG contrast tests on digital screens today.",
+      "project": null,
+      "dir": "output/2026-12-26/video-1",
+      "delivered": true
     }
   ]
 }
