@@ -2207,6 +2207,54 @@
       "project": null,
       "dir": "output/2026-12-26/video-1",
       "delivered": true
+    },
+    {
+      "id": "261227-1",
+      "date": "2026-12-27",
+      "slot": 0,
+      "created_at": "2026-12-27T14:45:03",
+      "topic": "The early-2000s glossy \"Aqua\" buttons, reimagined",
+      "category": "retro_revival",
+      "format": "quote",
+      "angle": "reflective",
+      "voice": "Contrarian but fair: challenge a popular habit, then give the nuance.",
+      "theme": "grid",
+      "hook": "We spent a decade stripping away every drop of gloss from our buttons, only to realize users lost the urge to click.",
+      "project": null,
+      "dir": "output/2026-12-27/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261227-2",
+      "date": "2026-12-27",
+      "slot": 1,
+      "created_at": "2026-12-27T14:45:54",
+      "topic": "Reducing decision fatigue on a pricing page",
+      "category": "problem_solving",
+      "format": "single",
+      "angle": "bold_statement",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "accent",
+      "hook": "A junior designer asked me why I cut our pricing matrix from five side-by-side tiers down to one highlighted card.",
+      "project": null,
+      "dir": "output/2026-12-27/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261227-v1",
+      "date": "2026-12-27",
+      "slot": 99,
+      "created_at": "2026-12-27T14:47:05",
+      "topic": "\"The 3-click rule\" and why click count is the wrong metric",
+      "category": "misconceptions",
+      "format": "video",
+      "angle": "video",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "gradient",
+      "hook": "I watched someone easily complete a 7-step wizard, then struggle on a 2-click screen crammed with dropdowns.",
+      "project": null,
+      "dir": "output/2026-12-27/video-1",
+      "delivered": true
     }
   ]
 }
