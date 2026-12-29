@@ -2303,6 +2303,54 @@
       "project": null,
       "dir": "output/2026-12-28/video-1",
       "delivered": true
+    },
+    {
+      "id": "261229-1",
+      "date": "2026-12-29",
+      "slot": 0,
+      "created_at": "2026-12-29T15:57:34",
+      "topic": "IBM Carbon and designing for dense enterprise data",
+      "category": "brand_systems",
+      "format": "single",
+      "angle": "bold_statement",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "brutal",
+      "hook": "A data table beats a list when you need to squeeze enterprise data into a screen.",
+      "project": null,
+      "dir": "output/2026-12-29/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261229-2",
+      "date": "2026-12-29",
+      "slot": 1,
+      "created_at": "2026-12-29T15:59:42",
+      "topic": "Visible, tactile toggles and switches instead of flat checkboxes",
+      "category": "retro_revival",
+      "format": "checklist",
+      "angle": "checklist",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "noir",
+      "hook": "Flat checkboxes feel like paper cuts on touch screens.",
+      "project": null,
+      "dir": "output/2026-12-29/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261229-v1",
+      "date": "2026-12-29",
+      "slot": 99,
+      "created_at": "2026-12-29T16:00:22",
+      "topic": "Breaking the grid on purpose without making a mess",
+      "category": "breaking_norms",
+      "format": "video",
+      "angle": "video",
+      "voice": "Share a mistake you used to make and what you do now.",
+      "theme": "blueprint",
+      "hook": "I used to force every single card and banner onto strict 12-column grid lines until every page started feeling identical.",
+      "project": null,
+      "dir": "output/2026-12-29/video-1",
+      "delivered": true
     }
   ]
 }
