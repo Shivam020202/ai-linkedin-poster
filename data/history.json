@@ -2351,6 +2351,38 @@
       "project": null,
       "dir": "output/2026-12-29/video-1",
       "delivered": true
+    },
+    {
+      "id": "261230-1",
+      "date": "2026-12-30",
+      "slot": 0,
+      "created_at": "2026-12-30T15:33:09",
+      "topic": "\"Dark mode is just inverted colours\"",
+      "category": "misconceptions",
+      "format": "checklist",
+      "angle": "quick_tip",
+      "voice": "Playful and curious: 'what if we tried…', then show what happens.",
+      "theme": "clay",
+      "hook": "What if we tried taking a clean light UI, hitting invert, and calling it dark mode?",
+      "project": null,
+      "dir": "output/2026-12-30/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261230-v1",
+      "date": "2026-12-30",
+      "slot": 99,
+      "created_at": "2026-12-30T15:38:17",
+      "topic": "Using variable fonts to build an expressive type system",
+      "category": "experiments",
+      "format": "video",
+      "angle": "video",
+      "voice": "Contrarian but fair: challenge a popular habit, then give the nuance.",
+      "theme": "tiles",
+      "hook": "We load four separate font files just to bold a single word in a button.",
+      "project": null,
+      "dir": "output/2026-12-30/video-1",
+      "delivered": true
     }
   ]
 }
