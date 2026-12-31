@@ -2383,6 +2383,54 @@
       "project": null,
       "dir": "output/2026-12-30/video-1",
       "delivered": true
+    },
+    {
+      "id": "261231-1",
+      "date": "2026-12-31",
+      "slot": 0,
+      "created_at": "2026-12-31T15:39:02",
+      "topic": "Atlassian's design system and designing for many products at once",
+      "category": "brand_systems",
+      "format": "single",
+      "angle": "myth_vs_reality",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "skeuo",
+      "hook": "People think Atlassian built one design system so Jira and Confluence would look identical.",
+      "project": null,
+      "dir": "output/2026-12-31/post-1",
+      "delivered": true
+    },
+    {
+      "id": "261231-2",
+      "date": "2026-12-31",
+      "slot": 1,
+      "created_at": "2026-12-31T15:39:50",
+      "topic": "Writing the interface copy before drawing a single box",
+      "category": "experiments",
+      "format": "quote",
+      "angle": "insight",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "grid",
+      "hook": "Drafting the microcopy in plain text before touching Figma turned out to be the fastest way to spot broken UI logic.",
+      "project": null,
+      "dir": "output/2026-12-31/post-2",
+      "delivered": true
+    },
+    {
+      "id": "261231-v1",
+      "date": "2026-12-31",
+      "slot": 99,
+      "created_at": "2026-12-31T15:42:22",
+      "topic": "Classic print editorial layouts on the web",
+      "category": "retro_revival",
+      "format": "video",
+      "angle": "video",
+      "voice": "Share a mistake you used to make and what you do now.",
+      "theme": "accent",
+      "hook": "I used to cram magazine-style multi-column typography into web layouts without fixing dynamic viewport scaling.",
+      "project": null,
+      "dir": "output/2026-12-31/video-1",
+      "delivered": true
     }
   ]
 }
