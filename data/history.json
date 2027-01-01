@@ -2431,6 +2431,54 @@
       "project": null,
       "dir": "output/2026-12-31/video-1",
       "delivered": true
+    },
+    {
+      "id": "270101-1",
+      "date": "2027-01-01",
+      "slot": 0,
+      "created_at": "2027-01-01T16:00:07",
+      "topic": "Micro-interactions that give feedback instead of just moving",
+      "category": "modern_trends",
+      "format": "carousel",
+      "angle": "breakdown",
+      "voice": "Lead with a question a junior designer asked you, then answer it.",
+      "theme": "gradient",
+      "hook": "A junior designer asked me last week why our buttons don't bounce when users tap them.",
+      "project": null,
+      "dir": "output/2027-01-01/post-1",
+      "delivered": true
+    },
+    {
+      "id": "270101-2",
+      "date": "2027-01-01",
+      "slot": 1,
+      "created_at": "2027-01-01T16:00:57",
+      "topic": "Big, opinionated typography in places we usually play safe",
+      "category": "breaking_norms",
+      "format": "single",
+      "angle": "before_after",
+      "voice": "Open with a short scenario from a recent (unnamed) project.",
+      "theme": "glass",
+      "hook": "Replacing tiny 14px headers with 32px display type on a settings page made the whole layout feel instantly clearer.",
+      "project": null,
+      "dir": "output/2027-01-01/post-2",
+      "delivered": true
+    },
+    {
+      "id": "270101-v1",
+      "date": "2027-01-01",
+      "slot": 99,
+      "created_at": "2027-01-01T16:04:27",
+      "topic": "What Google's Material Design 3 teaches about dynamic colour",
+      "category": "brand_systems",
+      "format": "video",
+      "angle": "video",
+      "voice": "Contrarian but fair: challenge a popular habit, then give the nuance.",
+      "theme": "aurora",
+      "hook": "Dynamic colour isn’t a gimmick; it reshapes every pixel of a UI.",
+      "project": null,
+      "dir": "output/2027-01-01/video-1",
+      "delivered": true
     }
   ]
 }
