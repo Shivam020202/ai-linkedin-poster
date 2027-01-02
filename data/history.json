@@ -2479,6 +2479,54 @@
       "project": null,
       "dir": "output/2027-01-01/video-1",
       "delivered": true
+    },
+    {
+      "id": "270102-1",
+      "date": "2027-01-02",
+      "slot": 0,
+      "created_at": "2027-01-02T14:45:33",
+      "topic": "Designing a whole screen in greyscale before adding any colour",
+      "category": "experiments",
+      "format": "quote",
+      "angle": "reflective",
+      "voice": "Direct teaching voice: state the rule, then show it.",
+      "theme": "editorial",
+      "hook": "If a layout doesn't work in pure greyscale, throwing blue buttons at it won't save it.",
+      "project": null,
+      "dir": "output/2027-01-02/post-1",
+      "delivered": true
+    },
+    {
+      "id": "270102-2",
+      "date": "2027-01-02",
+      "slot": 1,
+      "created_at": "2027-01-02T14:46:07",
+      "topic": "\"Users don't scroll\" — what actually happens below the fold",
+      "category": "misconceptions",
+      "format": "checklist",
+      "angle": "checklist",
+      "voice": "Observational: something you noticed in an everyday app (describe it generically unless the topic names a brand).",
+      "theme": "brutal",
+      "hook": "A 100vh hero section with a solid background is usually why people stop scrolling.",
+      "project": null,
+      "dir": "output/2027-01-02/post-2",
+      "delivered": true
+    },
+    {
+      "id": "270102-v1",
+      "date": "2027-01-02",
+      "slot": 99,
+      "created_at": "2027-01-02T14:47:13",
+      "topic": "Designing search for people who don't know what the thing is called",
+      "category": "problem_solving",
+      "format": "video",
+      "angle": "video",
+      "voice": "Playful and curious: 'what if we tried…', then show what happens.",
+      "theme": "noir",
+      "hook": "What if someone searches for \"that squiggly tool\" because they forgot it's called a Bezier pen?",
+      "project": null,
+      "dir": "output/2027-01-02/video-1",
+      "delivered": true
     }
   ]
 }
